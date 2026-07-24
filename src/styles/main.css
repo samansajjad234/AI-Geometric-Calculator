@@ -1,0 +1,282 @@
+.home-container {
+    display: flex;
+    height: 100vh;
+}
+
+.left-panel {
+    width: 70%;
+    padding: 10px;
+}
+
+.right-panel {
+    width: 30%;
+    background: #1e293b;
+    color: white;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+.right-panel button,
+.right-panel input {
+    width: 100%;
+    margin-bottom: 10px;
+}
+/* --- AI Chat UI --- */
+.ai-chat {
+  display: flex;
+  flex-direction: column;
+  height: 420px;
+}
+
+.chat-window {
+  flex: 1;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chat-empty {
+  color: #999;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.chat-bubble {
+  max-width: 80%;
+  padding: 8px 12px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+.chat-bubble p {
+  margin: 4px 0 0 0;
+  white-space: pre-wrap;
+}
+
+.chat-bubble-label {
+  font-size: 11px;
+  font-weight: bold;
+  opacity: 0.6;
+}
+
+.chat-bubble-user {
+  align-self: flex-end;
+  background: #4f46e5;
+  color: #fff;
+}
+
+.chat-bubble-ai {
+  align-self: flex-start;
+  background: #eee;
+  color: #222222;
+}
+
+.chat-bubble-user p,
+.chat-bubble-ai p {
+  color: inherit;
+}
+
+.chat-bubble-loading p {
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.chat-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-input-row textarea {
+  flex: 1;
+  resize: none;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-family: inherit;
+  background: #ffffff;
+  color: #111111;
+}
+
+.chat-input-row button {
+  padding: 0 16px;
+  border-radius: 8px;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  width: auto;
+  flex: 0 0 130px;
+  margin-bottom: 0;
+}
+
+.chat-input-row button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* --- Image Upload --- */
+.image-upload-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.image-upload-controls textarea {
+  resize: none;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-family: inherit;
+  background: #ffffff;
+  color: #111111;
+}
+
+.image-upload-controls button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #4f46e5;
+  color: #fff;
+  cursor: pointer;
+  width: auto;
+  align-self: flex-start;
+}
+
+.image-upload-controls button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.image-upload-answer {
+  margin-top: 14px;
+  background: #ffffff;
+  color: #111111;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.image-upload-answer p {
+  margin: 6px 0 0 0;
+  white-space: pre-wrap;
+  color: inherit;
+}
+
+/* --- Sidebar Tabs --- */
+.sidebar-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.sidebar-tab {
+  flex: 1;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: transparent;
+  color: #cbd5e1;
+  cursor: pointer;
+  font-size: 13px;
+  width: auto;
+  margin-bottom: 0;
+}
+
+.sidebar-tab-active {
+  background: #4f46e5;
+  color: #ffffff;
+  border-color: #4f46e5;
+}
+
+/* --- Calculator --- */
+.calculator-mode-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.calculator-mode-row button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: transparent;
+  color: #cbd5e1;
+  cursor: pointer;
+  width: auto;
+  margin-bottom: 0;
+}
+
+.calc-mode-active {
+  background: #4f46e5 !important;
+  color: #ffffff !important;
+  border-color: #4f46e5 !important;
+}
+
+.calculator-body {
+  background: #ffffff;
+  color: #111111;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.calculator-body label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #111111;
+}
+
+.calculator-body select,
+.calculator-body input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #ffffff;
+  color: #111111;
+  width: 100%;
+}
+
+.calculator-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.calculator-calc-btn {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #4f46e5;
+  color: #ffffff;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.calculator-error {
+  color: #dc2626;
+  font-size: 13px;
+}
+
+.calculator-results {
+  background: #f1f5f9;
+  border-radius: 8px;
+  padding: 10px;
+  color: #111111;
+}
+
+.calculator-results p {
+  margin: 4px 0;
+  color: #111111;
+}
